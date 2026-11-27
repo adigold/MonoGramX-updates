@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.4.2</title>
+      <pubDate>Fri, 27 Nov 2026 18:56:29 +0200</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Control, Command, Option and Shift checkboxes in every keystroke field, so a combination can be built by ticking boxes as well as by pressing the keys.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.4.2/MonoGramX-0.4.2.zip" type="application/octet-stream" sparkle:edSignature="E9KiuMMHL8UBt95RooogC/Sgbq5tB6CDxBaGhvDajzojlJW/bo78u2C5x420dxzctzuICav8Ky53EbFHnCXIDQ==" length="3267026"/>
+    </item>
+    <item>
       <title>Version 0.4.1</title>
       <pubDate>Fri, 27 Nov 2026 16:29:48 +0200</pubDate>
       <sparkle:version>5</sparkle:version>
