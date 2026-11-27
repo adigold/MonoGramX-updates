@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.4.1</title>
+      <pubDate>Fri, 27 Nov 2026 16:29:48 +0200</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The Core screen preview is now a rounded box. Clearer text when no app has been in front yet.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.4.1/MonoGramX-0.4.1.zip" type="application/octet-stream" sparkle:edSignature="oeGd9O9Kd+Ca4YQ4fcwxbxEUGLZnTrZE1Qc4fb49laAK1VnX5ufBIaOBSBx1lijYzDzokghZCt8Xbt6+x3QGCQ==" length="3259705"/>
+    </item>
+    <item>
       <title>Version 0.4.0</title>
       <pubDate>Fri, 27 Nov 2026 16:27:54 +0200</pubDate>
       <sparkle:version>4</sparkle:version>
