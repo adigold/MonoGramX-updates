@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.4.4</title>
+      <pubDate>Fri, 27 Nov 2026 21:19:03 +0200</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Import from Monogram, in the Setup menu. Bring your old Monogram profiles across: keystrokes, media keys, MIDI, dials, sliders and the Core&#x27;s buttons. Anything that can&#x27;t come across is listed before you import.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.4.4/MonoGramX-0.4.4.zip" type="application/octet-stream" sparkle:edSignature="cukw7eDdVpWTtkfwlv8ha/vUXu49bGh4pqdE4kIHumreo8vEzWW070HzOaH64lcCJ7N4LwCrKD4RqkhKw9SGDw==" length="3359659"/>
+    </item>
+    <item>
       <title>Version 0.4.3</title>
       <pubDate>Fri, 27 Nov 2026 19:30:11 +0200</pubDate>
       <sparkle:version>7</sparkle:version>
