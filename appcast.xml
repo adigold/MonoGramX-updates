@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.4.3</title>
+      <pubDate>Fri, 27 Nov 2026 19:30:11 +0200</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Arrows to turn the picture on the Core&#x27;s screen, so the app icon sits upright on your hardware. The preview in the app stays as it is.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.4.3/MonoGramX-0.4.3.zip" type="application/octet-stream" sparkle:edSignature="CqAPKDnnvTmqKXzEwBeN4xSbxolnH/fnVML5Oc2mjQoh9e6GxL99ZNosbBcfT0lCMD5/ik9W0xRCac29ZfqsAQ==" length="3272072"/>
+    </item>
+    <item>
       <title>Version 0.4.2</title>
       <pubDate>Fri, 27 Nov 2026 18:56:29 +0200</pubDate>
       <sparkle:version>6</sparkle:version>
