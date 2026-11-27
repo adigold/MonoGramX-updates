@@ -5,5 +5,14 @@
     <link>https://github.com/adigold/MonoGramX-updates</link>
     <language>en</language>
     <!-- items -->
+    <item>
+      <title>Version 0.4.0</title>
+      <pubDate>Fri, 27 Nov 2026 16:27:54 +0200</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Automatic updates. A switch to keep the console on one setup instead of following the app in front. Clearer labels showing which setup is in use.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.4.0/MonoGramX-0.4.0.zip" type="application/octet-stream" sparkle:edSignature="oIxvVSryDc/w0z4xQG0xGyCdHkV9wr/baXGuRcdey8ce9d06qv1JV9fh4VB9iPMRZtPby/Qw1p1DzJWCODAVBw==" length="3258767"/>
+    </item>
   </channel>
 </rss>
