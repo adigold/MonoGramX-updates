@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.4.5</title>
+      <pubDate>Sat, 28 Nov 2026 07:25:10 +0200</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A console page that draws your modules the way they are joined, with a tab for each app setup; click any control to edit it while the console stays in view. Open and Save setups as files. More actions: hold, push and turn, MIDI program change, note velocity, key sequences, next and previous setup, sideways scroll and screen brightness. The version and an update badge now sit in the sidebar.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.4.5/MonoGramX-0.4.5.zip" type="application/octet-stream" sparkle:edSignature="pTAyuhYV2bNBfVqfjO06mwLX8WSRtsacpkmo4Bh9erKIoHdsEFRZx6N50N+l482fnovak6K+nLBFf9wiN+KCAg==" length="3610759"/>
+    </item>
+    <item>
       <title>Version 0.4.4</title>
       <pubDate>Fri, 27 Nov 2026 21:19:03 +0200</pubDate>
       <sparkle:version>8</sparkle:version>
