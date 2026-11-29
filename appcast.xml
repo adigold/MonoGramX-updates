@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.5.0</title>
+      <pubDate>Sun, 29 Nov 2026 17:11:16 +0200</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>MonoGramX now uses a free serial number. The first time you open this version, enter your email and serial. No serial yet? Click Get one free: it arrives by email in seconds. You only do this once, and it works on all your Macs.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.5.0/MonoGramX-0.5.0.zip" type="application/octet-stream" sparkle:edSignature="H1X1XUiBKk8qK+50fS10CL6TIk28PriLxfU4l4+edKmesoNFFD2orW1TpADznr53AZktVml3fjsyW9E2+dsVCA==" length="3773618"/>
+    </item>
+    <item>
       <title>Version 0.4.9</title>
       <pubDate>Sun, 29 Nov 2026 16:02:33 +0200</pubDate>
       <sparkle:version>13</sparkle:version>
