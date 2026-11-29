@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.5.1</title>
+      <pubDate>Sun, 29 Nov 2026 17:29:10 +0200</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A short thank-you animation right after you unlock MonoGramX. If MonoGramX is not registered yet, the menu bar menu now says so, with Enter Your Serial and Get a Free Serial.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.5.1/MonoGramX-0.5.1.zip" type="application/octet-stream" sparkle:edSignature="JpZuB4qKJnaCKIzSZhhOPuCYL9Ny6c5OUASJd0tlZFN5Ub7TZAiJ9ErXetUBrRuBKtg6/fIedArb2/dRxRYSBQ==" length="3800148"/>
+    </item>
+    <item>
       <title>Version 0.5.0</title>
       <pubDate>Sun, 29 Nov 2026 17:11:16 +0200</pubDate>
       <sparkle:version>14</sparkle:version>
