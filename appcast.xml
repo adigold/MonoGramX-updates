@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.4.7</title>
+      <pubDate>Sun, 29 Nov 2026 11:37:32 +0200</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.4.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Import from Monogram is back in the Setup menu: it finds your old Monogram profiles, shows what comes across for each one, and imports several at once.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.4.7/MonoGramX-0.4.7.zip" type="application/octet-stream" sparkle:edSignature="6lNV8QagTEL9ewj5gVaRLhNoE0Wj0voTcL+EVZFJSd49CylP1QXTo5LEKO9NiW5nZGC4a2/W3a2KsdR9OiuIBg==" length="3611232"/>
+    </item>
+    <item>
       <title>Version 0.4.6</title>
       <pubDate>Sun, 29 Nov 2026 09:16:07 +0200</pubDate>
       <sparkle:version>10</sparkle:version>
