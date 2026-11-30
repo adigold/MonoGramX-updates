@@ -1,4 +1,7 @@
 # MonoGramX updates
 
-Update feed and downloads for MonoGramX, a Mac app for the Monogram Creative Console.
-The app checks `appcast.xml` once a day. Every download is signed with a Developer ID, notarised by Apple and signed for Sparkle.
+Update feed and downloads for MonoGramX, a free Mac app for the Monogram Creative Console.
+
+**Download MonoGramX and get your free serial at [monogramx.adigoldstein.com](https://monogramx.adigoldstein.com).**
+
+The app checks `appcast.xml` once a day for updates. Every download is signed and notarised by Apple.
