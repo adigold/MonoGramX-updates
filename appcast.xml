@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.5.2</title>
+      <pubDate>Fri, 18 Dec 2026 15:50:38 +0200</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The Orbiter now works: assign its ring and tilt. It is drawn at its real size, so the modules around it sit in the right place. New Arrange button to make the picture match your console. New Help page, in the Help menu.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.5.2/MonoGramX-0.5.2.zip" type="application/octet-stream" sparkle:edSignature="lIfTaV66BlyAEnr1huYM240kkZvOiGVc/3+hCt4wRyqnmcFuhwAsBNH1+lXypsXgkW4dybFyl6QbvmtfQ0SkCw==" length="3833336"/>
+    </item>
+    <item>
       <title>Version 0.5.1</title>
       <pubDate>Sun, 29 Nov 2026 17:29:10 +0200</pubDate>
       <sparkle:version>15</sparkle:version>
