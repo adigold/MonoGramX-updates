@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.5.3</title>
+      <pubDate>Sat, 19 Dec 2026 10:12:43 +0200</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A new icon, in the app and in the menu bar.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.5.3/MonoGramX-0.5.3.zip" type="application/octet-stream" sparkle:edSignature="rwkpnXr5ILkGVfkbqrbmERjkUOzWzvd6ot9vE/dMdxon/9mcPMwbdyV8rIuf8eCXHdQ3rvoTT6qOpVAz+f1sCw==" length="2158686"/>
+    </item>
+    <item>
       <title>Version 0.5.2</title>
       <pubDate>Fri, 18 Dec 2026 15:50:38 +0200</pubDate>
       <sparkle:version>16</sparkle:version>
