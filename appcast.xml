@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.5.5</title>
+      <pubDate>Sun, 20 Dec 2026 19:41:59 +0200</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The Console Layout page now always fits the window. Arrange keeps the tabs, Reset and Done in view, the Open, Save and Arrange names are no longer cut off, and the picture of your console grows with big windows.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.5.5/MonoGramX-0.5.5.zip" type="application/octet-stream" sparkle:edSignature="BmOWRbV+4cdYAm/3hh79KJKcjboBTOIYSrQLartkEfGEUyeJdZKzC3daOVTqTaKg9Bm8ALOTRg7Uvw+ytCNdBA==" length="2446689"/>
+    </item>
+    <item>
       <title>Version 0.5.4</title>
       <pubDate>Sun, 20 Dec 2026 08:39:47 +0200</pubDate>
       <sparkle:version>18</sparkle:version>
