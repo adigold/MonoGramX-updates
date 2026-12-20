@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Version 0.5.4</title>
+      <pubDate>Sun, 20 Dec 2026 08:39:47 +0200</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A new Settings window (Cmd+,): pause the console, test every button, set dial speed and direction, stop sliders from jumping, dim the lights, choose what the Core&#x27;s screen shows, back up your setups every day and keep them the same on all your Macs. Buttons can now do something different on a double press.</p>]]></description>
+      <enclosure url="https://github.com/adigold/MonoGramX-updates/releases/download/v0.5.4/MonoGramX-0.5.4.zip" type="application/octet-stream" sparkle:edSignature="OM+g3BkR4KZBvAZBtkl1TuSr3i0aUV1JgBZDkREGVLmcG9zuJu9WMKaWfCrZjgzYK8cuDRy8LPB9bYpWUcVRCQ==" length="2440704"/>
+    </item>
+    <item>
       <title>Version 0.5.3</title>
       <pubDate>Sat, 19 Dec 2026 10:12:43 +0200</pubDate>
       <sparkle:version>17</sparkle:version>
